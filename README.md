@@ -93,5 +93,5 @@ ICRA-Project/
 Admin Login : Email : admin@icra.com - Password: Admin@123
 User Login : You can Register a new user.
 
-Author - Ankit singh
+Author - Ankit singh $ binit Pandey
 
